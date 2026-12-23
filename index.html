@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#81d8d0">
+  <title>NIE QIANG — Architecture, AI, Robotics &amp; Creative Builds</title>
+  <meta name="description" content="Independent builder in Guangzhou working in architectural design. Exploring AI, robotics, smart-home hardware, photography, and badminton.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,700..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body id="home">
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <!-- Handcrafted SVG Symbol Sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+    <defs>
+      <symbol id="ic-out" viewBox="0 0 16 16">
+        <path d="M2 14 14 2M3 2h11v11" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+
+      <symbol id="ic-logo" viewBox="0 0 48 32">
+        <rect x="2" y="2" width="44" height="28" rx="7" fill="#183c31" stroke="#f2c14e" stroke-width="2"/>
+        <!-- snowy Christmas pine tree -->
+        <polygon points="24,5 15,16 33,16" fill="#2d7a59"/>
+        <polygon points="24,10 12,24 36,24" fill="#246348"/>
+        <rect x="21.5" y="24" width="5" height="4" rx="1" fill="#7c4a2d"/>
+        <!-- gold star & holly ornaments -->
+        <circle cx="24" cy="5.5" r="2.4" fill="#f2c14e"/>
+        <circle cx="20" cy="18" r="2" fill="#e63946"/>
+        <circle cx="28" cy="20" r="1.8" fill="#f2c14e"/>
+        <circle cx="24" cy="14" r="1.6" fill="#fff"/>
+      </symbol>
+
+      <symbol id="ic-burst" viewBox="0 0 120 120">
+        <path fill="currentColor" stroke="#97344b" stroke-width="2.2" stroke-linejoin="round"
+          d="M60 4l11 16 19-6 3 19 19 6-6 19 14 14-14 14 6 19-19 6-3 19-19-6-11 16-11-16-19 6-3-19-19-6 6-19L0 62l14-14-6-19 19-6 3-19 19 6Z"/>
+      </symbol>
+
+      <linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#35415e"/>
+        <stop offset="1" stop-color="#191f31"/>
+      </linearGradient>
+      <linearGradient id="g-orange" x1="0" y1="0" x2="0.8" y2="1">
+        <stop stop-color="#ffdd7a"/>
+        <stop offset="1" stop-color="#f28c38"/>
+      </linearGradient>
+      <linearGradient id="g-teal" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#6ce5d8"/>
+        <stop offset="1" stop-color="#1e9c99"/>
+      </linearGradient>
+      <linearGradient id="g-berry" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#ff7a92"/>
+        <stop offset="1" stop-color="#b12939"/>
+      </linearGradient>
+      <linearGradient id="g-violet" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#9e8cff"/>
+        <stop offset="1" stop-color="#4c46c9"/>
+      </linearGradient>
+      <linearGradient id="g-green" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#7ce39c"/>
+        <stop offset="1" stop-color="#228c5c"/>
+      </linearGradient>
+
+      <!-- 1. GULU Corgi (with festive holly sprig) -->
+      <symbol id="art-corgi" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="154" rx="56" ry="12" fill="#4f2938" opacity=".18"/>
+        <path d="M44 58 L32 24 L68 44 Z" fill="url(#g-orange)" stroke="#482736" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M136 58 L148 24 L112 44 Z" fill="url(#g-orange)" stroke="#482736" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M47 50 L40 33 L58 43 Z" fill="#ffc4ce"/>
+        <path d="M133 50 L140 33 L122 43 Z" fill="#ffc4ce"/>
+        <rect x="30" y="42" width="120" height="106" rx="26" fill="#fff8e4" stroke="#482736" stroke-width="5.5"/>
+        <rect x="30" y="106" width="120" height="42" rx="20" fill="url(#g-orange)" opacity=".22"/>
+        <rect x="44" y="56" width="92" height="58" rx="12" fill="#d9e5cf" stroke="#482736" stroke-width="4.5"/>
+        <circle cx="72" cy="80" r="5" fill="#2d3253"/>
+        <circle cx="108" cy="80" r="5" fill="#2d3253"/>
+        <ellipse cx="90" cy="88" rx="6" ry="4" fill="#2d3253"/>
+        <path d="M80 95 q10 8 20 0" fill="none" stroke="#2d3253" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="60" cy="90" r="4.5" fill="#ff99ac" opacity=".8"/>
+        <circle cx="120" cy="90" r="4.5" fill="#ff99ac" opacity=".8"/>
+        <circle cx="60" cy="130" r="7" fill="url(#g-berry)" stroke="#482736" stroke-width="3"/>
+        <circle cx="82" cy="130" r="7" fill="url(#g-teal)" stroke="#482736" stroke-width="3"/>
+        <rect x="104" y="124" width="28" height="12" rx="6" fill="#482736"/>
+        <!-- festive holly sprig -->
+        <ellipse cx="81" cy="40" rx="11" ry="6" transform="rotate(-24 81 40)" fill="#2d7a59" stroke="#183c31" stroke-width="3"/>
+        <ellipse cx="99" cy="40" rx="11" ry="6" transform="rotate(24 99 40)" fill="#2d7a59" stroke="#183c31" stroke-width="3"/>
+        <circle cx="90" cy="40" r="6" fill="#c92a38" stroke="#482736" stroke-width="2.5"/>
+      </symbol>
+
+      <!-- 2. Mijia MCP & Gesture Projector -->
+      <symbol id="art-projector" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="154" rx="58" ry="12" fill="#4f2938" opacity=".18"/>
+        <path d="M126 86 L168 58 L168 124 L126 106 Z" fill="#ffdc61" opacity=".55"/>
+        <path d="M126 90 L166 70 L166 112 L126 102 Z" fill="#fff8e4" opacity=".6"/>
+        <rect x="24" y="54" width="108" height="84" rx="22" fill="#f7f9fc" stroke="#482736" stroke-width="5.5"/>
+        <rect x="24" y="54" width="108" height="24" rx="14" fill="#d9e5f5" stroke="#482736" stroke-width="4.5"/>
+        <circle cx="100" cy="100" r="24" fill="url(#g-screen)" stroke="#482736" stroke-width="4.5"/>
+        <circle cx="100" cy="100" r="14" fill="#4c9aff"/>
+        <circle cx="95" cy="94" r="4.5" fill="#fff"/>
+        <g fill="#482736" opacity=".65">
+          <rect x="38" y="92" width="24" height="4" rx="2"/>
+          <rect x="38" y="102" width="24" height="4" rx="2"/>
+          <rect x="38" y="112" width="24" height="4" rx="2"/>
+        </g>
+        <circle cx="46" cy="66" r="4.5" fill="#27c97a"/>
+        <path d="M62 24 v14 M55 31 h14" stroke="#b12939" stroke-width="4.5" stroke-linecap="round"/>
+        <circle cx="88" cy="28" r="5" fill="#ffdc61" stroke="#482736" stroke-width="2.5"/>
+      </symbol>
+
+      <!-- 3. AuraPulse Health -->
+      <symbol id="art-health" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="154" rx="50" ry="11" fill="#4f2938" opacity=".18"/>
+        <circle cx="90" cy="88" r="58" fill="url(#g-screen)" stroke="#482736" stroke-width="5.5"/>
+        <circle cx="90" cy="88" r="44" fill="none" stroke="#364266" stroke-width="11"/>
+        <path d="M90 44 A44 44 0 1 1 48 101" fill="none" stroke="url(#g-teal)" stroke-width="11" stroke-linecap="round"/>
+        <path d="M90 58 A30 30 0 1 1 62 96" fill="none" stroke="#ff7a92" stroke-width="8" stroke-linecap="round"/>
+        <path d="M66 89 h12 l6-16 l9 30 l7-18 l6 4 h10" fill="none" stroke="#ffdc61" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="136" cy="36" r="7" fill="#ffdc61" stroke="#482736" stroke-width="3"/>
+        <circle cx="44" cy="40" r="5" fill="#6ce5d8" stroke="#482736" stroke-width="2.5"/>
+      </symbol>
+
+      <!-- 4. Function Universe -->
+      <symbol id="art-math" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="154" rx="54" ry="11" fill="#4f2938" opacity=".18"/>
+        <rect x="24" y="34" width="132" height="110" rx="24" fill="url(#g-screen)" stroke="#482736" stroke-width="5.5"/>
+        <g stroke="#50628c" stroke-width="1.8" opacity=".6">
+          <line x1="40" y1="70" x2="140" y2="70"/>
+          <line x1="40" y1="108" x2="140" y2="108"/>
+          <line x1="70" y1="48" x2="70" y2="132"/>
+          <line x1="110" y1="48" x2="110" y2="132"/>
+        </g>
+        <path d="M36 96 C54 48, 72 132, 90 88 S126 48, 144 92" fill="none" stroke="#6ce5d8" stroke-width="7" stroke-linecap="round"/>
+        <path d="M36 112 C56 64, 74 140, 92 98 S126 68, 144 108" fill="none" stroke="#ff7a92" stroke-width="5.5" stroke-linecap="round" opacity=".9"/>
+        <circle cx="90" cy="88" r="8" fill="#ffdc61" stroke="#482736" stroke-width="3"/>
+      </symbol>
+
+      <!-- 5. C6 Macro Pad -->
+      <symbol id="art-macropad" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="152" rx="58" ry="12" fill="#4f2938" opacity=".18"/>
+        <rect x="22" y="48" width="136" height="94" rx="20" fill="#2d3253" stroke="#482736" stroke-width="5.5"/>
+        <rect x="28" y="42" width="124" height="86" rx="16" fill="#fff8e4" stroke="#482736" stroke-width="4.5"/>
+        <g stroke="#482736" stroke-width="3.5">
+          <rect x="40" y="54" width="28" height="28" rx="7" fill="#ff7a92"/>
+          <rect x="76" y="54" width="28" height="28" rx="7" fill="#ffdc61"/>
+          <rect x="112" y="54" width="28" height="28" rx="7" fill="#6ce5d8"/>
+          <rect x="40" y="90" width="28" height="28" rx="7" fill="#9e8cff"/>
+          <rect x="76" y="90" width="28" height="28" rx="7" fill="#ffd8b4"/>
+          <circle cx="126" cy="104" r="14" fill="url(#g-orange)"/>
+        </g>
+        <circle cx="126" cy="104" r="5" fill="#482736"/>
+      </symbol>
+
+      <!-- 6. Raspberry Pi 5 -->
+      <symbol id="art-pi5" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="154" rx="58" ry="12" fill="#4f2938" opacity=".18"/>
+        <rect x="22" y="44" width="136" height="98" rx="14" fill="url(#g-green)" stroke="#482736" stroke-width="5.5"/>
+        <rect x="34" y="52" width="90" height="16" rx="4" fill="#2d3253"/>
+        <g fill="#ffdc61">
+          <circle cx="42" cy="57" r="2.2"/><circle cx="52" cy="57" r="2.2"/><circle cx="62" cy="57" r="2.2"/><circle cx="72" cy="57" r="2.2"/><circle cx="82" cy="57" r="2.2"/><circle cx="92" cy="57" r="2.2"/><circle cx="102" cy="57" r="2.2"/><circle cx="112" cy="57" r="2.2"/>
+          <circle cx="42" cy="63" r="2.2"/><circle cx="52" cy="63" r="2.2"/><circle cx="62" cy="63" r="2.2"/><circle cx="72" cy="63" r="2.2"/><circle cx="82" cy="63" r="2.2"/><circle cx="92" cy="63" r="2.2"/><circle cx="102" cy="63" r="2.2"/><circle cx="112" cy="63" r="2.2"/>
+        </g>
+        <rect x="52" y="84" width="38" height="38" rx="6" fill="#d9e5f5" stroke="#482736" stroke-width="4"/>
+        <text x="71" y="109" text-anchor="middle" font-family="monospace" font-weight="700" font-size="14" fill="#2d3253">Pi5</text>
+        <rect x="130" y="76" width="24" height="22" rx="4" fill="#e5e9f2" stroke="#482736" stroke-width="3.5"/>
+        <rect x="130" y="106" width="24" height="24" rx="4" fill="#4c9aff" stroke="#482736" stroke-width="3.5"/>
+      </symbol>
+
+      <!-- 7. TBM-06 Soundscape -->
+      <symbol id="art-synth" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="154" rx="54" ry="11" fill="#4f2938" opacity=".18"/>
+        <rect x="26" y="42" width="128" height="100" rx="22" fill="url(#g-violet)" stroke="#482736" stroke-width="5.5"/>
+        <rect x="42" y="60" width="96" height="44" rx="10" fill="#191f31" stroke="#482736" stroke-width="3.5"/>
+        <g fill="#6ce5d8">
+          <rect x="52" y="82" width="8" height="14" rx="4"/>
+          <rect x="66" y="70" width="8" height="26" rx="4" fill="#ffdc61"/>
+          <rect x="80" y="66" width="8" height="30" rx="4" fill="#ff7a92"/>
+          <rect x="94" y="74" width="8" height="22" rx="4"/>
+          <rect x="108" y="68" width="8" height="28" rx="4" fill="#ffdc61"/>
+          <rect x="122" y="80" width="8" height="16" rx="4"/>
+        </g>
+        <circle cx="56" cy="122" r="9" fill="#fff8e4" stroke="#482736" stroke-width="3.5"/>
+        <circle cx="90" cy="122" r="9" fill="#fff8e4" stroke="#482736" stroke-width="3.5"/>
+        <circle cx="124" cy="122" r="9" fill="#fff8e4" stroke="#482736" stroke-width="3.5"/>
+      </symbol>
+
+      <!-- 8. Mi Cam Webcam -->
+      <symbol id="art-cam" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="154" rx="46" ry="11" fill="#4f2938" opacity=".18"/>
+        <rect x="64" y="128" width="52" height="20" rx="10" fill="#d9e5f5" stroke="#482736" stroke-width="4.5"/>
+        <circle cx="90" cy="82" r="52" fill="#fff" stroke="#482736" stroke-width="5.5"/>
+        <circle cx="90" cy="82" r="32" fill="url(#g-screen)" stroke="#482736" stroke-width="4.5"/>
+        <circle cx="90" cy="82" r="16" fill="#3a68c9"/>
+        <circle cx="83" cy="75" r="5.5" fill="#fff"/>
+        <circle cx="90" cy="42" r="4.5" fill="#27c97a"/>
+      </symbol>
+
+      <!-- 9. MateBook Bridge -->
+      <symbol id="art-bridge" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="154" rx="60" ry="11" fill="#4f2938" opacity=".18"/>
+        <rect x="18" y="64" width="66" height="46" rx="8" fill="#4c9aff" stroke="#482736" stroke-width="4.5"/>
+        <rect x="12" y="110" width="78" height="11" rx="5" fill="#d9e5f5" stroke="#482736" stroke-width="4"/>
+        <rect x="96" y="48" width="66" height="46" rx="8" fill="#ff7a92" stroke="#482736" stroke-width="4.5"/>
+        <rect x="90" y="94" width="78" height="11" rx="5" fill="#fff8e4" stroke="#482736" stroke-width="4"/>
+        <path d="M52 58 C68 28, 112 24, 128 42" fill="none" stroke="#ffdc61" stroke-width="7" stroke-linecap="round"/>
+        <path d="M52 58 C68 28, 112 24, 128 42" fill="none" stroke="#482736" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/>
+      </symbol>
+
+      <!-- 10. Design Bid AI Team -->
+      <symbol id="art-agents" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="154" rx="56" ry="11" fill="#4f2938" opacity=".18"/>
+        <path d="M26 56 h42 l12 14 h74 v72 a12 12 0 0 1 -12 12 H38 a12 12 0 0 1 -12 -12 Z" fill="url(#g-orange)" stroke="#482736" stroke-width="5" stroke-linejoin="round"/>
+        <rect x="48" y="34" width="66" height="58" rx="8" fill="#fff8e4" stroke="#482736" stroke-width="4"/>
+        <g stroke="#2d3253" stroke-width="4" stroke-linecap="round">
+          <line x1="60" y1="50" x2="100" y2="50"/>
+          <line x1="60" y1="62" x2="90" y2="62"/>
+        </g>
+        <circle cx="122" cy="112" r="24" fill="#27c97a" stroke="#482736" stroke-width="4.5"/>
+        <path d="M111 112 l8 8 l15-16" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+
+      <!-- 11. YouTube Shorts Factory -->
+      <symbol id="art-shorts" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="154" rx="44" ry="11" fill="#4f2938" opacity=".18"/>
+        <rect x="48" y="24" width="84" height="128" rx="18" fill="url(#g-berry)" stroke="#482736" stroke-width="5.5"/>
+        <rect x="58" y="40" width="64" height="90" rx="10" fill="#fff8e4" stroke="#482736" stroke-width="3.5"/>
+        <polygon points="82,70 82,102 108,86" fill="#b12939" stroke="#482736" stroke-width="3.5" stroke-linejoin="round"/>
+        <rect x="66" y="112" width="48" height="8" rx="4" fill="#ffdc61"/>
+        <circle cx="90" cy="141" r="4" fill="#fff8e4"/>
+      </symbol>
+
+      <!-- 12. Cone Spiral Limit -->
+      <symbol id="art-cone" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="140" rx="54" ry="16" fill="#6ce5d8" stroke="#482736" stroke-width="4.5"/>
+        <path d="M90 26 L36 140 M90 26 L144 140" stroke="#482736" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="90" cy="60" rx="16" ry="5" fill="none" stroke="#b12939" stroke-width="3.5"/>
+        <ellipse cx="90" cy="84" rx="27" ry="8" fill="none" stroke="#ffdc61" stroke-width="4"/>
+        <ellipse cx="90" cy="110" rx="39" ry="12" fill="none" stroke="#4c46c9" stroke-width="4"/>
+        <circle cx="90" cy="26" r="6" fill="#ffdc61" stroke="#482736" stroke-width="3"/>
+      </symbol>
+
+      <!-- 13. CrinklePop Squishy -->
+      <symbol id="art-squishy" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="154" rx="52" ry="11" fill="#4f2938" opacity=".18"/>
+        <path d="M40 94 C40 48, 62 34, 90 34 C118 34, 140 48, 140 94 C140 130, 126 146, 90 146 C54 146, 40 130, 40 94 Z"
+          fill="#ffc4ce" stroke="#482736" stroke-width="5.5"/>
+        <path d="M62 62 C70 50, 84 48, 96 52" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+        <circle cx="72" cy="96" r="5.5" fill="#482736"/>
+        <circle cx="108" cy="96" r="5.5" fill="#482736"/>
+        <path d="M82 106 q8 8 16 0" fill="none" stroke="#482736" stroke-width="4" stroke-linecap="round"/>
+        <rect x="60" y="70" width="12" height="5" rx="2.5" fill="#ffdc61" transform="rotate(-25 66 72)"/>
+        <rect x="108" y="64" width="12" height="5" rx="2.5" fill="#6ce5d8" transform="rotate(20 114 66)"/>
+      </symbol>
+
+      <!-- 14. Mini Kanban -->
+      <symbol id="art-kanban" viewBox="0 0 180 180">
+        <ellipse cx="90" cy="154" rx="56" ry="11" fill="#4f2938" opacity=".18"/>
+        <rect x="24" y="38" width="132" height="106" rx="18" fill="#fff8e4" stroke="#482736" stroke-width="5.5"/>
+        <rect x="38" y="54" width="30" height="74" rx="8" fill="#e1eef7"/>
+        <rect x="75" y="54" width="30" height="74" rx="8" fill="#fbd7df"/>
+        <rect x="112" y="54" width="30" height="74" rx="8" fill="#cde9d5"/>
+        <rect x="43" y="62" width="20" height="14" rx="4" fill="#4c9aff"/>
+        <rect x="43" y="82" width="20" height="14" rx="4" fill="#fff" stroke="#482736" stroke-width="2"/>
+        <rect x="80" y="62" width="20" height="18" rx="4" fill="#ff7a92"/>
+        <rect x="117" y="62" width="20" height="14" rx="4" fill="#27c97a"/>
+        <rect x="117" y="82" width="20" height="14" rx="4" fill="#27c97a"/>
+        <rect x="117" y="102" width="20" height="14" rx="4" fill="#ffdc61"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="page">
+    <header>
+      <a class="location micro" href="#home" aria-label="NIE QIANG, Guangzhou, China. Back to top">
+        <svg aria-hidden="true"><use href="#ic-logo"/></svg>
+        Guangzhou, CN
+      </a>
+      <nav aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a class="desktop" href="https://github.com/nieqiang-echo" target="_blank" rel="noopener">GitHub <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></a>
+        <a href="mailto:nieqiang0518@gmail.com">Email <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Blister Pack -->
+      <section class="pack" aria-labelledby="name">
+        <!-- Festive Snowy Evergreen & Fairy-Light Garland -->
+        <svg class="iceland-bg" viewBox="0 0 1080 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="snow-peak" x1="0" y1="0" x2="0" y2="1">
+              <stop stop-color="#e9f6f3" stop-opacity=".22"/>
+              <stop offset="1" stop-color="#183c31" stop-opacity=".04"/>
+            </linearGradient>
+            <radialGradient id="warm-glow" cx="50%" cy="50%" r="50%">
+              <stop stop-color="#f2c14e" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#f2c14e" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <!-- Soft twinkling snowflakes -->
+          <g fill="#f3fbf9" opacity=".62">
+            <circle cx="96" cy="84" r="3"/><circle cx="192" cy="138" r="2.2"/><circle cx="312" cy="70" r="3.4"/>
+            <circle cx="445" cy="118" r="2"/><circle cx="564" cy="82" r="2.8"/><circle cx="690" cy="132" r="2.4"/>
+            <circle cx="818" cy="76" r="3"/><circle cx="944" cy="148" r="2.6"/><circle cx="1012" cy="88" r="2.2"/>
+            <circle cx="64" cy="212" r="2.4"/><circle cx="520" cy="196" r="2"/><circle cx="998" cy="228" r="2.8"/>
+          </g>
+          <!-- Warm golden Christmas light glow -->
+          <ellipse cx="780" cy="410" rx="180" ry="85" fill="url(#warm-glow)"/>
+          <!-- Distant snowy mountain silhouettes -->
+          <path d="M0 455 L130 335 L230 392 L340 298 L455 415 L560 355 L680 432 L805 322 L930 402 L1080 342 L1080 560 L0 560 Z" fill="url(#snow-peak)"/>
+          <!-- Fairy-light string garland along top corners -->
+          <path d="M0 16 Q180 78 360 12 M720 12 Q900 78 1080 16" fill="none" stroke="rgba(242,193,78,0.42)" stroke-width="2"/>
+          <g>
+            <circle cx="88" cy="39" r="5" fill="#f2c14e"/><circle cx="180" cy="48" r="5" fill="#e63946"/><circle cx="272" cy="37" r="4.5" fill="#f3fbf9"/>
+            <circle cx="808" cy="37" r="4.5" fill="#f3fbf9"/><circle cx="900" cy="48" r="5" fill="#e63946"/><circle cx="992" cy="39" r="5" fill="#f2c14e"/>
+          </g>
+          <!-- Snowy pine treeline foreground -->
+          <path d="M0 560 L0 486 L20 450 L36 486 L54 442 L74 486 L96 456 L116 490 L138 446 L160 492 L188 462 L212 496 L242 456 L268 498 L302 468 L332 504 L380 512 L700 512 L752 496 L782 460 L810 496 L838 450 L864 494 L890 448 L918 492 L944 456 L970 494 L998 444 L1026 490 L1052 454 L1080 486 L1080 560 Z" fill="#0d221b" opacity=".88"/>
+        </svg>
+
+        <div class="topstrip micro">
+          <span>Build Kit · Christmas Edition</span>
+          <span class="punch" aria-hidden="true"></span>
+          <span>4 pieces</span>
+        </div>
+
+        <div class="packagehead">
+          <h1 id="name">NIE QIANG</h1>
+          <p>I build independent projects in Guangzhou. I work in architectural design, and I'm passionate about AI, robotics, photography, and badminton.</p>
+          <a class="badge" href="#projects" aria-label="14 projects built. Browse projects">
+            <svg aria-hidden="true"><use href="#ic-burst"/></svg>
+            <b>14</b>projects<br>built
+          </a>
+        </div>
+
+        <div class="rack" role="group" aria-label="Choose a featured project">
+          <a class="pick" href="#projects/gulu-corgi" data-pick="gulu-corgi" aria-controls="product-gulu-corgi" aria-pressed="true">
+            <span class="blister"><svg class="art" aria-hidden="true"><use href="#art-corgi"/></svg></span>
+            <span class="itemname">GULU Corgi</span>
+          </a>
+          <a class="pick" href="#projects/mijia-mcp" data-pick="mijia-mcp" aria-controls="product-mijia-mcp" aria-pressed="false">
+            <span class="blister"><svg class="art" aria-hidden="true"><use href="#art-projector"/></svg></span>
+            <span class="itemname">Mijia MCP</span>
+          </a>
+          <a class="pick" href="#projects/aurapulse" data-pick="aurapulse" aria-controls="product-aurapulse" aria-pressed="false">
+            <span class="blister"><svg class="art" aria-hidden="true"><use href="#art-health"/></svg></span>
+            <span class="itemname">AuraPulse</span>
+          </a>
+          <a class="pick" href="#projects/function-universe" data-pick="function-universe" aria-controls="product-function-universe" aria-pressed="false">
+            <span class="blister"><svg class="art" aria-hidden="true"><use href="#art-math"/></svg></span>
+            <span class="itemname">Function Lab</span>
+          </a>
+        </div>
+
+        <div class="lower">
+          <div class="captions" aria-live="polite">
+            <div class="caption" id="product-gulu-corgi">
+              <a href="#projects/gulu-corgi" data-open="gulu-corgi">GULU Corgi <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></a>
+              <p>A tiny ESP32-S3 + 4.2" RLCD desktop companion firmware.</p>
+            </div>
+            <div class="caption" id="product-mijia-mcp" hidden>
+              <a href="#projects/mijia-mcp" data-open="mijia-mcp">Mijia MCP <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></a>
+              <p>Control smart-home projectors and cameras with AI and hand gestures.</p>
+            </div>
+            <div class="caption" id="product-aurapulse" hidden>
+              <a href="#projects/aurapulse" data-open="aurapulse">AuraPulse <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></a>
+              <p>Multimodal AI personal health cockpit synced with Apple Watch.</p>
+            </div>
+            <div class="caption" id="product-function-universe" hidden>
+              <a href="#projects/function-universe" data-open="function-universe">Function Lab <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></a>
+              <p>Interactive 2D/3D parameter playground for 21 math functions.</p>
+            </div>
+          </div>
+          <div class="barcode" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- Projects Sheet -->
+      <section id="projects" class="sheet collection" aria-labelledby="projects-title">
+        <div class="sheethead">
+          <h2 id="projects-title">Project collection</h2>
+          <span class="micro">14 builds</span>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter projects by category">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="hardware" aria-pressed="false">Hardware</button>
+          <button type="button" data-filter="bridge" aria-pressed="false">Smart Home</button>
+          <button type="button" data-filter="ai" aria-pressed="false">AI &amp; Automation</button>
+          <button type="button" data-filter="creative" aria-pressed="false">Creative Web</button>
+        </div>
+
+        <div class="gallery">
+          <!-- 1 -->
+          <details class="project" id="projects/gulu-corgi" data-category="hardware" data-color="2">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-corgi"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">GULU Corgi</span>
+              <span class="summary">ESP32-S3 + 4.2" RLCD desktop mini-terminal firmware.</span>
+            </summary>
+            <div class="info">
+              <h3>GULU Corgi</h3>
+              <p>Built with PlatformIO and Arduino for ESP32-S3 (16MB Flash + PSRAM), driving a low-power 4.2-inch reflective RLCD screen as a compact desk companion.</p>
+              <p class="credit">Firmware · ESP32-S3 · 4.2" RLCD</p>
+              <div class="tags"><span class="tag">ESP32-S3</span><span class="tag">PlatformIO</span><span class="tag">PSRAM</span><span class="tag">RLCD</span></div>
+            </div>
+          </details>
+
+          <!-- 2 -->
+          <details class="project" id="projects/mijia-mcp" data-category="bridge|ai" data-color="0">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-projector"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">Mijia MCP</span>
+              <span class="summary">Control Xiaomi devices with AI and hand gestures.</span>
+            </summary>
+            <div class="info">
+              <h3>Mijia MCP &amp; Gesture Control</h3>
+              <p>Custom MCP server connecting a Redmi Smart Projector Lite and Xiaomi Smart Camera 3 for property inspection, scenes, and snapshots, paired with MediaPipe gesture recognition.</p>
+              <p class="credit">Smart Home · MCP Server · Computer Vision</p>
+              <div class="tags"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">OpenCV</span><span class="tag">MediaPipe</span></div>
+            </div>
+          </details>
+
+          <!-- 3 -->
+          <details class="project" id="projects/aurapulse" data-category="ai" data-color="1">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-health"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">AuraPulse</span>
+              <span class="summary">Personal multimodal AI health dashboard.</span>
+            </summary>
+            <div class="info">
+              <h3>AuraPulse Health</h3>
+              <p>Full-stack PWA built with FastAPI, SQLite, and Gemini multimodal models. Features photo meal logging, natural-language workouts, PDF lab-report extraction, and an Apple Watch webhook.</p>
+              <p class="credit">Full-Stack PWA · Multimodal AI</p>
+              <div class="tags"><span class="tag">FastAPI</span><span class="tag">SQLite</span><span class="tag">Gemini</span><span class="tag">Apple Watch</span></div>
+            </div>
+          </details>
+
+          <!-- 4 -->
+          <details class="project" id="projects/function-universe" data-category="creative" data-color="4">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-math"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">Function Lab</span>
+              <span class="summary">Interactive 2D/3D playground for 21 math functions.</span>
+            </summary>
+            <div class="info">
+              <h3>Function Universe</h3>
+              <p>An interactive atlas of 21 mathematical functions across four categories—elementary, special, engineering, and higher-dimensional curves—with real-time parameter controls.</p>
+              <p class="credit">Data Visualization · Single-File Web App</p>
+              <div class="tags"><span class="tag">HTML5</span><span class="tag">Canvas</span><span class="tag">Math 3D</span></div>
+            </div>
+          </details>
+
+          <!-- 5 -->
+          <details class="project" id="projects/c6-macropad" data-category="hardware" data-color="3">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-macropad"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">C6 Macro Pad</span>
+              <span class="summary">Custom USB macro keypad powered by ESP32-C6.</span>
+            </summary>
+            <div class="info">
+              <h3>C6 Macro Pad</h3>
+              <p>A compact desktop macro pad built on ESP32-C6 DevKitC-1 using native USB CDC serial and ArduinoJson configuration to trigger scripts and workflows with one press.</p>
+              <p class="credit">Firmware · ESP32-C6 · USB</p>
+              <div class="tags"><span class="tag">ESP32-C6</span><span class="tag">PlatformIO</span><span class="tag">ArduinoJson</span></div>
+            </div>
+          </details>
+
+          <!-- 6 -->
+          <details class="project" id="projects/pi5-lab" data-category="hardware|creative" data-color="5">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-pi5"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">Pi5 Lab</span>
+              <span class="summary">Interactive Raspberry Pi 5 learning workbench.</span>
+            </summary>
+            <div class="info">
+              <h3>Pi5 Lab</h3>
+              <p>A zero-build learning guide for Raspberry Pi 5 (BCM2712 + RP1), featuring an interactive 40-pin GPIO map, config.txt generator, command cheat sheet, and quizzes.</p>
+              <p class="credit">Educational Tool · Vanilla ES Modules</p>
+              <div class="tags"><span class="tag">Raspberry Pi 5</span><span class="tag">GPIO</span><span class="tag">ES Modules</span></div>
+            </div>
+          </details>
+
+          <!-- 7 -->
+          <details class="project" id="projects/matebook-bridge" data-category="bridge" data-color="0">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-bridge"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">MateBook Bridge</span>
+              <span class="summary">Cross-device control, recording, and tuning scripts.</span>
+            </summary>
+            <div class="info">
+              <h3>MateBook Bridge</h3>
+              <p>A local toolkit bridging a Windows desktop and MateBook 13, including remote CLI control, AV recording utilities, and projector debloating scripts.</p>
+              <p class="credit">Utility Toolkit · Local Automation</p>
+              <div class="tags"><span class="tag">Python</span><span class="tag">ADB</span><span class="tag">AV Recorder</span></div>
+            </div>
+          </details>
+
+          <!-- 8 -->
+          <details class="project" id="projects/design-bid-team" data-category="ai" data-color="2">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-agents"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">Design Bid AI Team</span>
+              <span class="summary">Multi-agent compliance workspace for architecture bids.</span>
+            </summary>
+            <div class="info">
+              <h3>Design Bid Compliance Team</h3>
+              <p>A 5-agent workflow tailored for architectural design institutes, with red-flag checklists, lessons-learned logs, and run tracking to catch disqualifying errors early.</p>
+              <p class="credit">AI Workflow · Multi-Agent System</p>
+              <div class="tags"><span class="tag">Multi-Agent</span><span class="tag">Architecture</span><span class="tag">Compliance</span></div>
+            </div>
+          </details>
+
+          <!-- 9 -->
+          <details class="project" id="projects/mi-cam-webcam" data-category="bridge" data-color="4">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-cam"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">Mi Cam Webcam</span>
+              <span class="summary">Turn a Xiaomi camera into a local virtual webcam.</span>
+            </summary>
+            <div class="info">
+              <h3>Mi Cam Webcam</h3>
+              <p>Bundles go2rtc and ffmpeg with one-click Windows scripts to bind, start, and stop a low-latency local virtual webcam feed from a Xiaomi smart camera.</p>
+              <p class="credit">Video Bridge · Windows Scripts</p>
+              <div class="tags"><span class="tag">go2rtc</span><span class="tag">FFmpeg</span><span class="tag">PowerShell</span></div>
+            </div>
+          </details>
+
+          <!-- 10 -->
+          <details class="project" id="projects/tbm06-studio" data-category="hardware" data-color="4">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-synth"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">TBM-06 Studio</span>
+              <span class="summary">Python real-time soundscape synth for TBM-06.</span>
+            </summary>
+            <div class="info">
+              <h3>TBM-06 Soundscape</h3>
+              <p>Procedural audio generator written with NumPy and sounddevice, automatically routing output via Windows WASAPI to a TBM-06 hardware device.</p>
+              <p class="credit">Audio Experiment · Python DSP</p>
+              <div class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">WASAPI</span></div>
+            </div>
+          </details>
+
+          <!-- 11 -->
+          <details class="project" id="projects/youtube-shorts" data-category="ai" data-color="1">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-shorts"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">Shorts Factory</span>
+              <span class="summary">Automated English learning video pipeline.</span>
+            </summary>
+            <div class="info">
+              <h3>YouTube Shorts Factory</h3>
+              <p>End-to-end Python pipeline that parses scripts, generates bilingual voiceovers, renders 1080×1920 vertical cards, stitches with FFmpeg, and uploads via YouTube Data API v3.</p>
+              <p class="credit">Content Automation · FFmpeg + API</p>
+              <div class="tags"><span class="tag">Python</span><span class="tag">FFmpeg</span><span class="tag">TTS</span><span class="tag">YouTube API</span></div>
+            </div>
+          </details>
+
+          <!-- 12 -->
+          <details class="project" id="projects/cone-spiral" data-category="creative" data-color="0">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-cone"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">Cone Spiral Limit</span>
+              <span class="summary">How a 1D spiral fills a 2D circle in the limit.</span>
+            </summary>
+            <div class="info">
+              <h3>Cone Spiral Limit</h3>
+              <p>An interactive geometry experiment wrapping a thin spiral down a cone and projecting it vertically onto the base disk to visualize calculus limits intuitively.</p>
+              <p class="credit">Geometry Lab · Interactive Web</p>
+              <div class="tags"><span class="tag">Geometry</span><span class="tag">Canvas</span><span class="tag">Single File</span></div>
+            </div>
+          </details>
+
+          <!-- 13 -->
+          <details class="project" id="projects/crinklepop" data-category="creative" data-color="1">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-squishy"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">CrinklePop</span>
+              <span class="summary">Interactive 3D ASMR squishy showcase PWA.</span>
+            </summary>
+            <div class="info">
+              <h3>CrinklePop Squishies</h3>
+              <p>A playful progressive web app showcasing 10 handmade crunchy squishy textures with interactive visual and sound feedback.</p>
+              <p class="credit">Brand Experience · PWA</p>
+              <div class="tags"><span class="tag">PWA</span><span class="tag">Interactive UI</span><span class="tag">Audio</span></div>
+            </div>
+          </details>
+
+          <!-- 14 -->
+          <details class="project" id="projects/mini-kanban" data-category="creative" data-color="5">
+            <summary>
+              <span class="sample"><svg class="art" aria-hidden="true"><use href="#art-kanban"/></svg><span class="plus" aria-hidden="true">+</span></span>
+              <span class="project-title">Mini Kanban</span>
+              <span class="summary">Minimal 3-column task board with confetti.</span>
+            </summary>
+            <div class="info">
+              <h3>Mini Kanban</h3>
+              <p>A lightweight drag-and-drop board with live progress tracking, localStorage persistence, and a Canvas confetti burst when tasks reach Done.</p>
+              <p class="credit">Productivity · Vanilla JS</p>
+              <div class="tags"><span class="tag">Vanilla JS</span><span class="tag">Drag &amp; Drop</span><span class="tag">Canvas</span></div>
+            </div>
+          </details>
+        </div>
+
+        <button type="button" class="action" id="more" hidden>Show all 14 projects</button>
+      </section>
+
+      <!-- About Sheet -->
+      <section id="about" class="sheet bio" aria-labelledby="about-title">
+        <div class="intro">
+          <div class="micro">Made in Guangzhou</div>
+          <h2 id="about-title">About me</h2>
+          <p>I'm Nie Qiang (Kian). I work in architectural design in Guangzhou and spend my spare time building independent projects across hardware, software, and AI.</p>
+          <p>I enjoy turning curious ideas into working things—from tiny ESP32 desk gadgets and gesture-controlled smart-home tools to multi-agent workflows and interactive math visualizations.</p>
+          <p>Outside the studio and terminal, you'll usually find me with a camera chasing light or on the badminton court. <a href="mailto:nieqiang0518@gmail.com">Feel free to say hello.</a></p>
+        </div>
+
+        <div class="notes">
+          <section id="experience">
+            <h3>Focus areas</h3>
+            <dl>
+              <dt>Architectural Design</dt>
+              <dd>Day job · Spatial thinking, structure, and precision</dd>
+              <dt>AI &amp; Automation</dt>
+              <dd>Multimodal apps, MCP servers, and multi-agent workflows</dd>
+              <dt>Robotics &amp; Hardware</dt>
+              <dd>ESP32-S3 / C6, Raspberry Pi 5, sensors, and desk gadgets</dd>
+            </dl>
+            <details>
+              <summary>Beyond the screen</summary>
+              <p>Photography keeps me sharp on composition, mood, and contrast—and badminton keeps the energy high after long build sessions.</p>
+            </details>
+          </section>
+
+          <section id="skills">
+            <h3>Tools I use</h3>
+            <p>Python, FastAPI, SQLite, HTML/CSS/JavaScript, Canvas, PlatformIO, Arduino, ESP32, Raspberry Pi 5, MediaPipe, OpenCV, FFmpeg, go2rtc, MCP, and Gemini multimodal models.</p>
+          </section>
+        </div>
+      </section>
+
+      <!-- Highlights Sheet -->
+      <section class="sheet honours" id="highlights" aria-labelledby="highlights-title">
+        <div class="sheethead">
+          <h2 id="highlights-title">Selected highlights</h2>
+          <svg aria-hidden="true"><use href="#ic-burst" style="color:#d94f26"/></svg>
+        </div>
+        <ul>
+          <li>
+            <a href="#projects/gulu-corgi" data-open="gulu-corgi">
+              <span><b>Desktop hardware exploration</b><small>ESP32-S3 + 16MB PSRAM + 4.2" RLCD firmware</small></span>
+              <span>GULU Corgi <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></span>
+            </a>
+          </li>
+          <li>
+            <a href="#projects/mijia-mcp" data-open="mijia-mcp">
+              <span><b>AI meets smart home</b><small>Custom MCP server with MediaPipe hand-gesture control</small></span>
+              <span>Mijia MCP <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></span>
+            </a>
+          </li>
+          <li>
+            <a href="#projects/aurapulse" data-open="aurapulse">
+              <span><b>Full-stack health intelligence</b><small>FastAPI + Gemini + real-time Apple Watch webhook</small></span>
+              <span>AuraPulse <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></span>
+            </a>
+          </li>
+          <li>
+            <a href="#projects/design-bid-team" data-open="design-bid-team">
+              <span><b>Multi-agent architecture workflow</b><small>Bid compliance reviews, checklists, and shared lessons</small></span>
+              <span>Design Bid AI <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></span>
+            </a>
+          </li>
+          <li>
+            <a href="#projects/function-universe" data-open="function-universe">
+              <span><b>Zero-dependency math atlas</b><small>21 interactive 2D/3D function models in a single file</small></span>
+              <span>Function Lab <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer id="links">
+      <h2>Say hello</h2>
+      <a class="email" href="mailto:nieqiang0518@gmail.com">nieqiang0518@gmail.com <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></a>
+      <nav aria-label="Social profiles">
+        <a href="https://github.com/nieqiang-echo" target="_blank" rel="noopener">GitHub <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></a>
+        <a href="https://x.com/QiangNie518" target="_blank" rel="noopener">X <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></a>
+        <a href="#projects">Projects <svg class="arrow" aria-hidden="true"><use href="#ic-out"/></svg></a>
+      </nav>
+      <a class="top" href="#home"><svg width="40" height="27" aria-hidden="true"><use href="#ic-logo"/></svg>Back to top ↑</a>
+    </footer>
+  </div>
+
+  <!-- Project Modal Viewer -->
+  <dialog id="viewer" aria-labelledby="project-name">
+    <div class="viewer-top">
+      <span class="micro" id="position"></span>
+      <button id="close" type="button" aria-label="Close project">×</button>
+    </div>
+    <div class="viewer-body"></div>
+    <div class="viewer-bottom">
+      <button type="button" id="prev" aria-label="Previous project">←</button>
+      <button type="button" id="copy">Copy link</button>
+      <button type="button" id="next" aria-label="Next project">→</button>
+    </div>
+    <p id="feedback" role="status"></p>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>
